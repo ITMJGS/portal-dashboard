@@ -38,7 +38,7 @@ window.DASHBOARDS = [
     nama: 'Penjualan F&B',
     departemen: 'Food & Beverage',
     deskripsi: 'Pendapatan, transaksi, tamu dan rata-rata per check untuk 7 restoran, per menu dan waktu makan.',
-    url: 'https://script.google.com/macros/s/AKfycbzi9DJUwi2j81Xi0dvzvKaN8srhfc1uH7n82YQgVgra_BxlKEr3cb63SrhelD2rQ38/exec',
+    url: 'https://script.google.com/macros/s/AKfycbwWVbMUXnulS2l3Lk6UZq_4aOWBxBdqJkfw15vfY04rxtPNugxna94lQoFF1__OzAZ4NA/exec',
     bingkai: true,
   },
 ];
