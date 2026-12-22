@@ -46,7 +46,7 @@ window.DASHBOARDS = [
     nama: 'F&B Revenue',
     departemen: 'Food & Beverage',
     deskripsi: 'Dashboard revenue F&B.',
-    url: 'https://script.google.com/macros/s/AKfycbwfbGbmz514KOug-NPijjEhlQbCKPfTx_pEFby--E_QTukpIpDyyr6z5ipL6QxSpDIehg/exec',
+    url: 'https://script.google.com/macros/s/AKfycbxwxX68iUwlVrulTzuO0Qn8P_nqtBH4g82npa7L--X-OZirvm_qKZHuybH5wClaiGJmtQ/exec',
     bingkai: true,
   },
 ];
