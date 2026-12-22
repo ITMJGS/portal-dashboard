@@ -35,10 +35,10 @@ window.DASHBOARDS = [
   },
   {
     id: 'fnb',
-    nama: 'Penjualan F&B',
+    nama: 'F&B Revenue (Old Rhapsody)',
     departemen: 'Food & Beverage',
     deskripsi: 'Pendapatan, transaksi, tamu dan rata-rata per check untuk 7 restoran, per menu dan waktu makan.',
-    url: 'https://script.google.com/macros/s/AKfycbwWVbMUXnulS2l3Lk6UZq_4aOWBxBdqJkfw15vfY04rxtPNugxna94lQoFF1__OzAZ4NA/exec',
+    url: 'https://script.google.com/macros/s/AKfycbwfbGbmz514KOug-NPijjEhlQbCKPfTx_pEFby--E_QTukpIpDyyr6z5ipL6QxSpDIehg/exec',
     bingkai: true,
   },
   {
